@@ -5,14 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
+<link rel="stylesheet" href="style.css">
   <title>Frontend Mentor | Age calculator app</title>
 
  
 </head>
 <body>
 
-  
+  <div class="container">
+    <sction class="input-data">
+      <section class="day input">
+        <label for="day">Day</label>
+        <input type="number" placeholder="DD">
+        <P id="dayErrorMsg1">Must be a valid day</P>
+        <P id="dayErrorMsg2">This field is required</P>
+      </section>
+      <section class="month input">
+        <label for="day">Month</label>
+        <input type="number" placeholder="MM">
+       <P id="monthErrorMsg1">Must be a valid day</P>
+        <P id="monthErrorMsg2">This field is required</P>
+      </section>
+      <section class="year input">
+        <label for="day">Day</label>
+        <input type="number" placeholder="YYYY">
+       <P id="yearErrorMsg1">Must be a valid day</P>
+        <P id="yearErrorMsg2">This field is required</P>
+      </section>
+
+    </sction>
+    <img src="icon-arrow.svg" alt="icon arrow">
+
+      <section class="output">
+        <p class="years"><span>--</span> years</p>
+        <p class="months"><span>--</span> months</p>
+        <p class="days"><span>--</span> days</p>
+      </section>
+  </div>
   
 </body>
 </html>
