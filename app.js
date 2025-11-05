@@ -3,7 +3,6 @@ const day = document.getElementById("day");
 const month = document.getElementById("month");
 const year = document.getElementById("year");
 
-
 form.addEventListener("submit", function (e) {
   e.preventDefault();
 
@@ -23,25 +22,45 @@ form.addEventListener("submit", function (e) {
   console.log(agemonth);
   console.log(ageday);
 
-  if(birthDay > 31 || birthDay < 0 ) {
+  if (birthDay > 31 || birthDay < 0) {
     dayErrorMsg1.style.display = "block";
     dayErrorMsg2.style.display = "none";
-  }else if(birthDay === '' || birthDay == 0 ){
+    day.style.border = " 1px solid red";
+  } else if (birthDay === "" || birthDay == 0) {
     dayErrorMsg2.style.display = "block";
     dayErrorMsg1.style.display = "none";
-  }else{
+    day.style.border = "1px solid red";
+  } else {
     dayErrorMsg1.style.display = "none";
     dayErrorMsg2.style.display = "none";
+    day.style.border = "1px solid hsla(0, 1%, 44%, 0.233)";
   }
 
-  if(birthMonth > 12 || birthMonth < 0 ) {
+  if (birthMonth > 12 || birthMonth < 0) {
     monthErrorMsg1.style.display = "block";
     monthErrorMsg2.style.display = "none";
-  }else if(birthMonth === '' || birthMonth == 0 ){
+    month.style.border = " 1px solid red";
+  } else if (birthMonth === "" || birthMonth == 0) {
     monthErrorMsg2.style.display = "block";
     monthErrorMsg1.style.display = "none";
-  }else{
+    month.style.border = " 1px solid red";
+  } else {
     monthErrorMsg1.style.display = "none";
     monthErrorMsg2.style.display = "none";
+    month.style.border = "1px solid hsla(0, 1%, 44%, 0.233)";
+  }
+
+  if (birthyear > currentYear || birthyear < 1900) {
+    yearErrorMsg1.style.display = "block";
+    yearErrorMsg2.style.display = "none";
+    year.style.border = " 1px solid red";
+  } else if (birthyear === "" || birthyear == 0) {
+    yearErrorMsg2.style.display = "block";
+    yearErrorMsg1.style.display = "none";
+    year.style.border = " 1px solid red";
+  } else {
+    yearErrorMsg1.style.display = "none";
+    yearErrorMsg2.style.display = "none";
+    year.style.border = "1px solid hsla(0, 1%, 44%, 0.233)";
   }
 });
