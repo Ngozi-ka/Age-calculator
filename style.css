@@ -1,108 +1,114 @@
 @font-face {
-    font-family: "Poppins";
-    src: url(:../assers/fonts/myfont.ttf) format("truetype");
+  font-family: "Poppins";
+  src: url(:../assers/fonts/myfont.ttf) format("truetype");
 }
 
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
-body{
-    font-family: "Poppins", sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    background-color: hsl(0, 0%, 86%);
+body {
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: hsl(0, 0%, 86%);
 }
 
-.container{
-    display: flex;
-    gap: 2rem;
-    flex-direction: column;
-    border: none;
-    border-radius: 2rem 2rem 6rem ;
-    padding: 2rem 6rem 2rem 2rem;
-    position: relative;
-    background-color: hsl(0, 100%, 100%);
+.container {
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+  border: none;
+  border-radius: 2rem 2rem 6rem;
+  padding: 2rem 6rem 2rem 2rem;
+  position: relative;
+  background-color: hsl(0, 100%, 100%);
 }
 
-.input{
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding-bottom: 2rem;
+.input {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 2rem;
 }
 
-.input-data{
-    display: flex;
-    gap: 2rem;
-    align-items: center;
-    border-bottom: 1px solid hsl(0, 0%, 86%);
+.input-data > form {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  border-bottom: 1px solid hsl(0, 0%, 86%);
 }
 
-
-#dayErrorMsg1, #monthErrorMsg1, #yearErrorMsg1{
-    display: block;
-     font-size: 0.6rem;
-    color: hsl(0, 100%, 67%);
+#dayErrorMsg1,
+#monthErrorMsg1,
+#yearErrorMsg1 {
+  display: none;
+  font-size: 0.6rem;
+  color: hsl(0, 100%, 67%);
 }
 
-#dayErrorMsg2, #monthErrorMsg2, #yearErrorMsg2{
-    display: none;
-     font-size: 0.6rem;
-    color: hsl(0, 100%, 67%);
+#dayErrorMsg2,
+#monthErrorMsg2,
+#yearErrorMsg2 {
+  display: none;
+  font-size: 0.6rem;
+  color: hsl(0, 100%, 67%);
 }
 
-.input label{
-    font-size: 10px;
-    color: hsl(0, 1%, 44%);
-    font-weight: 700;
-    margin-bottom: 0.5rem;
+.input label {
+  font-size: 10px;
+  color: hsl(0, 1%, 44%);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
 }
 
-.input input{
-    width: 5rem;
-    height: 2rem;
-    padding: 0 0.5rem;
-    font-weight: 600;
-    border: 1px solid hsla(0, 1%, 44%, 0.233);
-    border-radius: 7px;
+.input input {
+  width: 5rem;
+  height: 2rem;
+  padding: 0 0.5rem;
+  font-weight: 600;
+  border: 1px solid hsla(0, 1%, 44%, 0.233);
+  border-radius: 7px;
+  outline: nones;
 }
 
-.input input::placeholder{
-    font-weight: 800;
-    font-size: 1rem;
+.input input::placeholder {
+  font-weight: 800;
+  font-size: 1rem;
 }
 
-.input input:hover{
-    border: 1px solid hsl(259, 100%, 65%);
-    transition: border 1s ease-in-out;
+.input input:hover {
+  border: 1px solid hsl(259, 100%, 65%);
+  transition: border 0.5s ease-in-out;
+  cursor: pointer;
 }
 
-.container img{
-    background: hsl(259, 100%, 65%);
-    position: absolute;
-    right: 13%;
-    bottom: 65%;
-    width: 2.8rem;
-    padding: 0.5rem;
-    border-radius: 50%;
+.container img {
+  background: hsl(259, 100%, 65%);
+  position: absolute;
+  right: 13%;
+  bottom: 65%;
+  width: 2.8rem;
+  padding: 0.5rem;
+  border-radius: 50%;
+  cursor: pointer;
 }
 
-.output{
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
+.output {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
-.output p{
-    font-size: 3rem;
-    font-weight: 800;
+.output p {
+  font-size: 3rem;
+  font-weight: 800;
 }
 
-.output span{
-    color: hsl(259, 100%, 65%);
+.output span {
+  color: hsl(259, 100%, 65%);
 }
