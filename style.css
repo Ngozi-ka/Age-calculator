@@ -73,7 +73,7 @@ body {
   font-weight: 600;
   border: 1px solid hsla(0, 1%, 44%, 0.233);
   border-radius: 7px;
-  outline: nones;
+  outline: none;
 }
 
 .input input::placeholder {

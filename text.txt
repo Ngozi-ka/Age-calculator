@@ -21,3 +21,13 @@
   -- years
   -- months
   -- days
+
+  if (ageday < 0) {
+    agemonth--;
+    ageday += 30;
+  }
+
+  if (agemonth < 0) {
+    ageyear--;
+    agemonth += 12;
+  }
